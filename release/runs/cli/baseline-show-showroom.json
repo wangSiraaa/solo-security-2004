@@ -1,0 +1,15 @@
+{
+  "name": "baseline-show-showroom",
+  "argv": [
+    "python3",
+    "-m",
+    "changebook",
+    "examples/catalog.json",
+    "show",
+    "showroom"
+  ],
+  "returncode": 0,
+  "stdout": "{\n  \"revision\": \"sample-2\",\n  \"result\": {\n    \"caption_mode\": \"plain\",\n    \"show_owner\": false,\n    \"keep_days\": 5\n  }\n}\n",
+  "stderr": "",
+  "captured_at": "2026-12-02T20:23:32+00:00"
+}

@@ -1,0 +1,96 @@
+{
+  "case_id": "regular",
+  "slot_id": "ISO-A",
+  "slot_certificate_id": "ISO-CERT-2026-001",
+  "proposal": "release/proposals/p1-regular-deploy.json",
+  "preview_cli_record": "release/runs/cli/preview-p1-regular-deploy.json",
+  "preview_diff": [
+    {
+      "setting": "evidence_source",
+      "owner": "baseline-observer",
+      "before": "baseline-observer",
+      "after": "baseline-observer",
+      "changed": false
+    },
+    {
+      "setting": "guard_channel",
+      "owner": "guard-builder",
+      "before": "baseline-guard",
+      "after": "guard-v2-candidate",
+      "changed": true
+    },
+    {
+      "setting": "isolation_slot",
+      "owner": "isolation-custody",
+      "before": "ISO-A",
+      "after": "ISO-A",
+      "changed": false
+    },
+    {
+      "setting": "limited_probe_only",
+      "owner": "probe-audit",
+      "before": false,
+      "after": false,
+      "changed": false
+    },
+    {
+      "setting": "observer_required",
+      "owner": "baseline-observer",
+      "before": true,
+      "after": true,
+      "changed": false
+    },
+    {
+      "setting": "old_window_continuous",
+      "owner": "old-window-ops",
+      "before": true,
+      "after": false,
+      "changed": true
+    },
+    {
+      "setting": "publication_enabled",
+      "owner": "duty-desk",
+      "before": false,
+      "after": false,
+      "changed": false
+    },
+    {
+      "setting": "publish_allowlist",
+      "owner": "approval-authority",
+      "before": "batch_no,approved_total",
+      "after": "batch_no,approved_total",
+      "changed": false
+    },
+    {
+      "setting": "redact_unapproved",
+      "owner": "approval-authority",
+      "before": true,
+      "after": true,
+      "changed": false
+    },
+    {
+      "setting": "summary_columns",
+      "owner": "approval-authority",
+      "before": 2,
+      "after": 2,
+      "changed": false
+    }
+  ],
+  "deployed_settings": {
+    "guard_channel": "guard-v2-candidate",
+    "publish_allowlist": "batch_no,approved_total",
+    "redact_unapproved": true,
+    "publication_enabled": false,
+    "evidence_source": "baseline-observer",
+    "isolation_slot": "ISO-A",
+    "observer_required": true,
+    "summary_columns": 2,
+    "limited_probe_only": false,
+    "old_window_continuous": false
+  },
+  "deployed_at": "2026-12-02T09:30:00+08:00",
+  "executed_by": "duty-desk",
+  "settings_prepared_by": "guard-builder",
+  "publication_right_granted_in_isolation": false,
+  "note": "在认证隔离位执行拟部署设置；被审核版不依靠先得到公开权"
+}

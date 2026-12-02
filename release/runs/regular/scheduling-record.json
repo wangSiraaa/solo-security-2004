@@ -1,0 +1,18 @@
+{
+  "rule": "一个不能暂停的已收业务须待后窗；不做常在桥接",
+  "deferred": [
+    {
+      "batch_id": "RELAY-20261202-03",
+      "sample_id": null,
+      "receipt_no": "RCV-20261202-003",
+      "received_at": "2026-12-02T08:40:00+08:00",
+      "source_station": "relay-north-02",
+      "status": "received",
+      "pausable": false,
+      "disposition": "defer_to_later_window",
+      "later_window": "2026-12-03T02:00:00+08:00",
+      "note": "一个不能暂停的已收业务；停止旧业务的切换不经过它，须待后窗处理，不做常桥接"
+    }
+  ],
+  "decision": "defer_to_later_window"
+}

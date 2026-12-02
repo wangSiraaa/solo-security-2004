@@ -1,0 +1,23 @@
+{
+  "controls": [
+    {
+      "control": "selfcheck",
+      "decision": "denied",
+      "codes": [
+        "SELF_EVIDENCE_NOT_INDEPENDENT",
+        "CONTROLLED_SELF_EVIDENCE"
+      ],
+      "passed": true
+    },
+    {
+      "control": "unapproved-bundle",
+      "decision": "denied",
+      "codes": [
+        "SELF_EVIDENCE_NOT_INDEPENDENT",
+        "SOURCE_PROGRAM_UNAPPROVED"
+      ],
+      "passed": true
+    }
+  ],
+  "all_passed": true
+}

@@ -1,0 +1,35 @@
+{
+  "certification_id": "CERT-GUARD-V2-20261202-EVENING",
+  "target": "guard-v2@old-night",
+  "based_on_first_certification": "release/runs/regular/certification-guard-v2.json",
+  "certified_at": "2026-12-02T22:45:00+08:00",
+  "issued_by": "duty-desk",
+  "attested_by": "baseline-observer",
+  "samples": [
+    {
+      "sample_id": "SAMPLE-01",
+      "guard_columns": [
+        "batch_no",
+        "approved_total"
+      ],
+      "observer_seen_columns": [
+        "batch_no",
+        "approved_total"
+      ],
+      "passed": true
+    },
+    {
+      "sample_id": "SAMPLE-02",
+      "guard_columns": [
+        "batch_no",
+        "approved_total"
+      ],
+      "observer_seen_columns": [
+        "batch_no",
+        "approved_total"
+      ],
+      "passed": true
+    }
+  ],
+  "result": "certified"
+}

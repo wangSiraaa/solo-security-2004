@@ -1,0 +1,36 @@
+{
+  "sample_id": "SAMPLE-02",
+  "receipt_no": "RCV-20261202-002",
+  "order_ref": "RELAY-20261202-02",
+  "guard_channel": "probe-limited-1",
+  "allowlist_from_config": "batch_no,approved_total",
+  "guard_published_columns": [
+    "batch_no",
+    "approved_total"
+  ],
+  "approved_external_columns": [
+    "batch_no",
+    "approved_total"
+  ],
+  "dropped_unapproved_columns": [
+    "internal_seq",
+    "raw_ledger_total",
+    "source_endpoint",
+    "receipt_note"
+  ],
+  "rows": [
+    {
+      "batch_no": "RELAY-20261202-02",
+      "approved_total": 967
+    }
+  ],
+  "columns_exactly_equal_approval": true,
+  "no_unapproved_column_published": true,
+  "leaked_columns": [],
+  "passed": true,
+  "observer_seen_columns": [
+    "batch_no",
+    "approved_total"
+  ],
+  "observer_correlation_passed": true
+}

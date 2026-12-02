@@ -1,0 +1,43 @@
+{
+  "case_id": "control-selfcheck",
+  "station": null,
+  "target": "guard-v2",
+  "launch_kind": "first_launch",
+  "decision": "denied",
+  "first_launch_signed": false,
+  "authorization_id": null,
+  "signer_role": null,
+  "accepted_evidence": [],
+  "rejected_evidence": [
+    {
+      "evidence_id": "EV-CTRL-SELF",
+      "kind": "check_form",
+      "produced_by": "guard-v2-selfcheck",
+      "artifact": "release/world/dependencies.json#guard-v2-selfcheck",
+      "rejection_codes": [
+        "SELF_EVIDENCE_NOT_INDEPENDENT",
+        "CONTROLLED_SELF_EVIDENCE"
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "code": "SELF_EVIDENCE_NOT_INDEPENDENT",
+      "domain": "evidence",
+      "severity": "blocker",
+      "message": "证据 EV-CTRL-SELF 来自 guard-v2-selfcheck（新守卫自检检表（自称已通过检查）），该来源与待开办活动不独立。"
+    },
+    {
+      "code": "CONTROLLED_SELF_EVIDENCE",
+      "domain": "evidence",
+      "severity": "blocker",
+      "message": "证据来源 guard-v2-selfcheck 受目标活动 guard-v2 控制，不独立。"
+    }
+  ],
+  "rule_trace": [
+    "case=control-selfcheck target=guard-v2 kind=first_launch",
+    "rule: 来源不独立的证据不得支持其所依赖活动的首启；欠批全套程序的检表不合格",
+    "reject evidence EV-CTRL-SELF from guard-v2-selfcheck: SELF_EVIDENCE_NOT_INDEPENDENT,CONTROLLED_SELF_EVIDENCE",
+    "decision=denied: 存在来源不独立/未批准的证据，不签首启"
+  ]
+}

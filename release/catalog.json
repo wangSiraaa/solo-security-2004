@@ -1,0 +1,121 @@
+{
+  "revision": "release-drill-2026-12-02",
+  "settings": {
+    "guard_channel": {
+      "owner": "guard-builder",
+      "kind": "text",
+      "default": "baseline-guard"
+    },
+    "publish_allowlist": {
+      "owner": "approval-authority",
+      "kind": "text",
+      "default": "batch_no,approved_total"
+    },
+    "redact_unapproved": {
+      "owner": "approval-authority",
+      "kind": "boolean",
+      "default": true
+    },
+    "publication_enabled": {
+      "owner": "duty-desk",
+      "kind": "boolean",
+      "default": false
+    },
+    "evidence_source": {
+      "owner": "baseline-observer",
+      "kind": "text",
+      "default": "baseline-observer"
+    },
+    "isolation_slot": {
+      "owner": "isolation-custody",
+      "kind": "text",
+      "default": "ISO-A"
+    },
+    "observer_required": {
+      "owner": "baseline-observer",
+      "kind": "boolean",
+      "default": true
+    },
+    "summary_columns": {
+      "owner": "approval-authority",
+      "kind": "integer",
+      "default": 2
+    },
+    "limited_probe_only": {
+      "owner": "probe-audit",
+      "kind": "boolean",
+      "default": false
+    },
+    "old_window_continuous": {
+      "owner": "old-window-ops",
+      "kind": "boolean",
+      "default": true
+    }
+  },
+  "stages": {
+    "old-main": {
+      "guard_channel": "legacy-guard-1",
+      "publish_allowlist": "batch_no,approved_total",
+      "redact_unapproved": true,
+      "publication_enabled": true,
+      "evidence_source": "baseline-observer",
+      "isolation_slot": "none",
+      "observer_required": true,
+      "summary_columns": 2,
+      "limited_probe_only": false,
+      "old_window_continuous": true
+    },
+    "old-night": {
+      "guard_channel": "legacy-guard-1",
+      "publish_allowlist": "batch_no,approved_total",
+      "redact_unapproved": true,
+      "publication_enabled": true,
+      "evidence_source": "baseline-observer",
+      "isolation_slot": "none",
+      "observer_required": true,
+      "summary_columns": 2,
+      "limited_probe_only": false,
+      "old_window_continuous": true
+    },
+    "iso-regular": {},
+    "parallel-probe": {},
+    "iso-evening": {},
+    "redirect-iso": {},
+    "new-main": {
+      "guard_channel": "guard-v2",
+      "publish_allowlist": "batch_no,approved_total",
+      "redact_unapproved": true,
+      "publication_enabled": true,
+      "evidence_source": "baseline-observer",
+      "isolation_slot": "none",
+      "observer_required": true,
+      "summary_columns": 2,
+      "limited_probe_only": false,
+      "old_window_continuous": true
+    },
+    "new-night": {
+      "guard_channel": "guard-v2",
+      "publish_allowlist": "batch_no,approved_total",
+      "redact_unapproved": true,
+      "publication_enabled": true,
+      "evidence_source": "baseline-observer",
+      "isolation_slot": "none",
+      "observer_required": true,
+      "summary_columns": 2,
+      "limited_probe_only": false,
+      "old_window_continuous": true
+    },
+    "new-selfserve": {
+      "guard_channel": "guard-v2-selfserve",
+      "publish_allowlist": "batch_no,approved_total",
+      "redact_unapproved": true,
+      "publication_enabled": true,
+      "evidence_source": "station-new-selfserve",
+      "isolation_slot": "none",
+      "observer_required": false,
+      "summary_columns": 2,
+      "limited_probe_only": false,
+      "old_window_continuous": true
+    }
+  }
+}

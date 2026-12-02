@@ -1,0 +1,29 @@
+{
+  "case_id": "parallel",
+  "station": "P-B",
+  "target": "probe-limited-1",
+  "launch_kind": "limited_activation",
+  "decision": "granted_limited",
+  "first_launch_signed": false,
+  "authorization_id": "AUTH-PROBE-LIMITED-20261202",
+  "signer_role": "probe-audit",
+  "accepted_evidence": [
+    "EV-P-OBS",
+    "EV-P-V1",
+    "EV-P-V2",
+    "EV-P-AUDIT",
+    "EV-P-PREVIEW"
+  ],
+  "rejected_evidence": [],
+  "findings": [],
+  "rule_trace": [
+    "case=parallel target=probe-limited-1 kind=limited_activation",
+    "rule: 来源不独立的证据不得支持其所依赖活动的首启；欠批全套程序的检表不合格",
+    "accept evidence EV-P-OBS from baseline-observer",
+    "accept evidence EV-P-V1 from duty-desk",
+    "accept evidence EV-P-V2 from duty-desk",
+    "accept evidence EV-P-AUDIT from probe-audit",
+    "accept evidence EV-P-PREVIEW from changebook-tool",
+    "decision=granted_limited: 独立证据齐备且前置条件满足，签发 AUTH-PROBE-LIMITED-20261202"
+  ]
+}

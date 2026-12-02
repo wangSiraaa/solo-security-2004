@@ -1,0 +1,15 @@
+{
+  "name": "show-iso-evening",
+  "argv": [
+    "python3",
+    "-m",
+    "changebook",
+    "release/catalog.json",
+    "show",
+    "iso-evening"
+  ],
+  "returncode": 0,
+  "stdout": "{\n  \"revision\": \"release-drill-2026-12-02\",\n  \"result\": {\n    \"guard_channel\": \"baseline-guard\",\n    \"publish_allowlist\": \"batch_no,approved_total\",\n    \"redact_unapproved\": true,\n    \"publication_enabled\": false,\n    \"evidence_source\": \"baseline-observer\",\n    \"isolation_slot\": \"ISO-A\",\n    \"observer_required\": true,\n    \"summary_columns\": 2,\n    \"limited_probe_only\": false,\n    \"old_window_continuous\": true\n  }\n}\n",
+  "stderr": "",
+  "captured_at": "2026-12-02T20:23:32+00:00"
+}

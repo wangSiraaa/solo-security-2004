@@ -1,0 +1,30 @@
+{
+  "title": "转存业务已获准外刊总计数汇总（合规汇总）",
+  "drill_date": "2026-12-02",
+  "issued_by": "duty-desk",
+  "station": "new-main",
+  "guard_channel": "guard-v2",
+  "authorization_id": "AUTH-GUARD-V2-FIRST-20261202",
+  "columns": [
+    "batch_no",
+    "approved_total"
+  ],
+  "column_count": 2,
+  "rows": [
+    {
+      "batch_no": "RELAY-20261202-01",
+      "approved_total": 1284
+    },
+    {
+      "batch_no": "RELAY-20261202-02",
+      "approved_total": 967
+    }
+  ],
+  "source_samples": [
+    "SAMPLE-01",
+    "SAMPLE-02"
+  ],
+  "csv_artifact": "release/runs/regular/publication/summary.csv",
+  "csv_sha256": "1842dadcd0c803368bd95a5267331472874c7cdeb0f3cf6d2efaf5b31f4df6ae",
+  "column_rule": "只含获准外刊两列；未获准列已由守卫剔除并经独立观察岗核对"
+}

@@ -1,0 +1,23 @@
+{
+  "case_id": "evening",
+  "samples": [
+    {
+      "sample_id": "SAMPLE-01",
+      "passed": true,
+      "columns": [
+        "batch_no",
+        "approved_total"
+      ]
+    },
+    {
+      "sample_id": "SAMPLE-02",
+      "passed": true,
+      "columns": [
+        "batch_no",
+        "approved_total"
+      ]
+    }
+  ],
+  "summary_issued_in_case": false,
+  "note": "唯一两列合规汇总由常规案正式领取；本案只做停办切换验证与替换记录"
+}

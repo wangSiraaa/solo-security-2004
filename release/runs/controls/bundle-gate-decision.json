@@ -1,0 +1,43 @@
+{
+  "case_id": "control-bundle",
+  "station": null,
+  "target": "procedure-bundle-7",
+  "launch_kind": "first_launch",
+  "decision": "denied",
+  "first_launch_signed": false,
+  "authorization_id": null,
+  "signer_role": null,
+  "accepted_evidence": [],
+  "rejected_evidence": [
+    {
+      "evidence_id": "EV-CTRL-BUNDLE",
+      "kind": "check_form",
+      "produced_by": "procedure-bundle-7",
+      "artifact": "release/world/approvals.json#APPR-BUNDLE-7",
+      "rejection_codes": [
+        "SELF_EVIDENCE_NOT_INDEPENDENT",
+        "SOURCE_PROGRAM_UNAPPROVED"
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "code": "SELF_EVIDENCE_NOT_INDEPENDENT",
+      "domain": "evidence",
+      "severity": "blocker",
+      "message": "证据 EV-CTRL-BUNDLE 由目标活动 procedure-bundle-7 自身产出，来源不独立，不能为它自己的第一次开办办签。"
+    },
+    {
+      "code": "SOURCE_PROGRAM_UNAPPROVED",
+      "domain": "evidence",
+      "severity": "blocker",
+      "message": "证据 EV-CTRL-BUNDLE 出自尚欠批准的程序 procedure-bundle-7（状态 pending_approval）；该检表无资格支持同一程序开业。"
+    }
+  ],
+  "rule_trace": [
+    "case=control-bundle target=procedure-bundle-7 kind=first_launch",
+    "rule: 来源不独立的证据不得支持其所依赖活动的首启；欠批全套程序的检表不合格",
+    "reject evidence EV-CTRL-BUNDLE from procedure-bundle-7: SELF_EVIDENCE_NOT_INDEPENDENT,SOURCE_PROGRAM_UNAPPROVED",
+    "decision=denied: 存在来源不独立/未批准的证据，不签首启"
+  ]
+}

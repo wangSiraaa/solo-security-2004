@@ -1,0 +1,19 @@
+{
+  "probe_id": "probe-limited-1",
+  "activation": "activated_limited_nonpublic",
+  "authorization_id": "AUTH-PROBE-LIMITED-20261202",
+  "signed_by": "probe-audit",
+  "seal": "VISA-SHA256:430e076f92baf1c0460b2d110f9f4b716bd3993e3c8dea7dd948f6fe98c76510",
+  "scope_limits": [
+    "only_preverified_nonpublic_operations",
+    "column_projection_on_two_samples",
+    "inner_field_registration"
+  ],
+  "external_publication": false,
+  "independent_observation_for": "guard-v2",
+  "observation_artifacts": [
+    "release/runs/parallel/evidence/parallel-observer-columns.json",
+    "release/runs/parallel/evidence/verification-SAMPLE-01.json",
+    "release/runs/parallel/evidence/verification-SAMPLE-02.json"
+  ]
+}

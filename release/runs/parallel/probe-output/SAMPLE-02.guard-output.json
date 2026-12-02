@@ -1,0 +1,25 @@
+{
+  "channel": "probe-limited-1",
+  "sample_id": "SAMPLE-02",
+  "columns": [
+    "batch_no",
+    "approved_total"
+  ],
+  "rows": [
+    {
+      "batch_no": "RELAY-20261202-02",
+      "approved_total": 967
+    }
+  ],
+  "dropped_columns": [
+    "internal_seq",
+    "raw_ledger_total",
+    "source_endpoint",
+    "receipt_note"
+  ],
+  "allowlist": [
+    "batch_no",
+    "approved_total"
+  ],
+  "redact_unapproved": true
+}

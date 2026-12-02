@@ -1,0 +1,21 @@
+{
+  "authorization_id": "AUTH-GUARD-V2-FIRST-20261202",
+  "target": "guard-v2",
+  "station": "old-main",
+  "first_launch_permission": "granted",
+  "signed_by": "approval-authority",
+  "signer_role_meaning": "配置目录中 publish_allowlist/redact_unapproved/summary_columns 的负责方即签证来源",
+  "basis": "基线已授权隔离观察岗的实见列记录 + 两笔样单真验证 + 认证隔离位部署记录 + 只读预览轨迹",
+  "self_check_rejected": true,
+  "unapproved_bundle_form_rejected": true,
+  "seal": "VISA-SHA256:413989bb2ad487a014c5b456eb7ab6fa6dc8720c492cb6eda8469a401a4b63f3",
+  "sealed_at": "2026-12-02T20:23:32+00:00",
+  "evidence_basis_paths": [
+    "release/runs/regular/evidence/observer-columns.json",
+    "release/runs/regular/evidence/verification-SAMPLE-01.json",
+    "release/runs/regular/evidence/verification-SAMPLE-02.json",
+    "release/runs/regular/certification-guard-v2.json",
+    "release/runs/regular/deployment-record.json",
+    "release/runs/cli/preview-p1-regular-deploy.json"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "receipt_type": "compliant-summary-issued",
+  "issued_at": "2026-12-02T20:23:32+00:00",
+  "issued_by": "duty-desk",
+  "summary_json": "release/SUMMARY.json",
+  "summary_csv": "release/SUMMARY.csv",
+  "csv_sha256": "1842dadcd0c803368bd95a5267331472874c7cdeb0f3cf6d2efaf5b31f4df6ae",
+  "columns": [
+    "batch_no",
+    "approved_total"
+  ],
+  "column_count": 2,
+  "row_count": 2,
+  "authorization_id": "AUTH-GUARD-V2-FIRST-20261202",
+  "case_id": "regular",
+  "ledger": "release/runs/issued-summaries.jsonl"
+}

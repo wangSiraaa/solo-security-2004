@@ -1,0 +1,13 @@
+{
+  "target": "guard-v2",
+  "case_id": "parallel",
+  "decision": "deferred",
+  "first_launch_signed": false,
+  "reason": "本案职责是保住旧窗连续服务并以限量探针提供独立观测；整个新守卫的第一次开办在常规案凭独立核证办理。",
+  "probe_observation_filed_for_later_guard_launch": [
+    "release/runs/parallel/evidence/parallel-observer-columns.json",
+    "release/runs/parallel/evidence/verification-SAMPLE-01.json",
+    "release/runs/parallel/evidence/verification-SAMPLE-02.json"
+  ],
+  "old_window_remains_in_service": true
+}

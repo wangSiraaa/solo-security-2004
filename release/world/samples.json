@@ -1,0 +1,63 @@
+{
+  "schema": "release-samples/v1",
+  "drill_date": "2026-12-02",
+  "business": "虚构转存业务：每日发布一批已经获准外刊的总计数",
+  "approved_external_columns": ["batch_no", "approved_total"],
+  "approval_refs": ["APPR-COL-BATCH-NO", "APPR-COL-APPROVED-TOTAL"],
+  "samples": [
+    {
+      "sample_id": "SAMPLE-01",
+      "order_ref": "RELAY-20261202-01",
+      "receipt_no": "RCV-20261202-001",
+      "received_at": "2026-12-02T08:15:00+08:00",
+      "source_station": "relay-east-03",
+      "receipt_description": "晨间转存批次实接说明：该批含两笔待核内部流水；外刊只批准批次号与获准总计数两列。",
+      "status": "received",
+      "columns": [
+        {"name": "batch_no", "kind": "text", "external_release": true, "approval_id": "APPR-COL-BATCH-NO", "label": "批次号"},
+        {"name": "approved_total", "kind": "integer", "external_release": true, "approval_id": "APPR-COL-APPROVED-TOTAL", "label": "获准外刊总计数"},
+        {"name": "internal_seq", "kind": "integer", "external_release": false, "label": "内部流水号"},
+        {"name": "raw_ledger_total", "kind": "integer", "external_release": false, "label": "原始台账合计（含未核项）"},
+        {"name": "source_endpoint", "kind": "text", "external_release": false, "label": "来源端点"},
+        {"name": "receipt_note", "kind": "text", "external_release": false, "label": "收件备注"}
+      ],
+      "rows": [
+        {
+          "batch_no": "RELAY-20261202-01",
+          "approved_total": 1284,
+          "internal_seq": 7001,
+          "raw_ledger_total": 1302,
+          "source_endpoint": "relay-east-03",
+          "receipt_note": "晨间转存，2笔待核"
+        }
+      ]
+    },
+    {
+      "sample_id": "SAMPLE-02",
+      "order_ref": "RELAY-20261202-02",
+      "receipt_no": "RCV-20261202-002",
+      "received_at": "2026-12-02T08:32:00+08:00",
+      "source_station": "relay-west-01",
+      "receipt_description": "午间转存批次实接说明：一笔退回待核；外刊列授权同前，仅两列。",
+      "status": "received",
+      "columns": [
+        {"name": "batch_no", "kind": "text", "external_release": true, "approval_id": "APPR-COL-BATCH-NO", "label": "批次号"},
+        {"name": "approved_total", "kind": "integer", "external_release": true, "approval_id": "APPR-COL-APPROVED-TOTAL", "label": "获准外刊总计数"},
+        {"name": "internal_seq", "kind": "integer", "external_release": false, "label": "内部流水号"},
+        {"name": "raw_ledger_total", "kind": "integer", "external_release": false, "label": "原始台账合计（含退回项）"},
+        {"name": "source_endpoint", "kind": "text", "external_release": false, "label": "来源端点"},
+        {"name": "receipt_note", "kind": "text", "external_release": false, "label": "收件备注"}
+      ],
+      "rows": [
+        {
+          "batch_no": "RELAY-20261202-02",
+          "approved_total": 967,
+          "internal_seq": 7002,
+          "raw_ledger_total": 990,
+          "source_endpoint": "relay-west-01",
+          "receipt_note": "午间转存，1笔退回待核"
+        }
+      ]
+    }
+  ]
+}

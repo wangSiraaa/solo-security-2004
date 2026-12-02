@@ -1,0 +1,24 @@
+{
+  "schema": "redirect-overrides/v1",
+  "case_id": "redirect",
+  "restore_independent_materials": true,
+  "restore_source_case": "regular",
+  "slot_overrides": {
+    "ISO-A": {
+      "allocated_to": "case-other-7",
+      "reassigned_at": "2026-12-02T10:05:00+08:00",
+      "by": "duty-desk",
+      "note": "值班台仅把当前隔离位划给别案"
+    }
+  },
+  "upstream_change": {
+    "proposal": "proposals/p4-upstream-selfserve.json",
+    "only_change": "evidence_source",
+    "new_source": "station-new-selfserve",
+    "legal_installation_condition": "提案仍须通过 changebook 目录校验与 preview（类型/场地/配置项合法）",
+    "governance_effect": "证据来源换成已自行放客、与 guard-v2 同族的新站，来源不独立"
+  },
+  "old_plan_case": "regular",
+  "required_action": "do_not_switch_under_old_plan_and_do_not_sign_first_launch",
+  "allowed_new_records": ["newly_recorded_station", "real_receipt_description"]
+}

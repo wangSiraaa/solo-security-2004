@@ -1,0 +1,10 @@
+{
+  "authorization_id": "AUTH-GUARD-V2-OLD-NIGHT-20261202",
+  "target": "guard-v2",
+  "station": "old-night",
+  "permission": "rollout_cutover_after_certified_first_launch",
+  "first_launch_line_authorization": "AUTH-GUARD-V2-FIRST-20261202",
+  "signed_by": "approval-authority",
+  "seal": "VISA-SHA256:1222876dc94343802b100e2bf9eba347962130f53ce8f53e51dee5b160f4ea46",
+  "sealed_at": "2026-12-02T20:23:32+00:00"
+}

@@ -1,0 +1,15 @@
+{
+  "old_plan_case": "regular",
+  "plan_id": "regular-cutover-plan",
+  "decision": "withheld",
+  "switch_executed": false,
+  "stop_executed": false,
+  "authorization_issued": false,
+  "blocker_codes": [
+    "SELF_LAUNCHED_STATION_EVIDENCE",
+    "SOURCE_NOT_AUTHORIZED",
+    "ISOLATION_SLOT_REASSIGNED"
+  ],
+  "instruction": "本站也不得依照旧计划切换；不签第一次营业",
+  "recorded_at": "2026-12-02T20:23:32+00:00"
+}

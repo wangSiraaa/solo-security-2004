@@ -1,0 +1,15 @@
+{
+  "name": "preview-p3-evening-deploy",
+  "argv": [
+    "python3",
+    "-m",
+    "changebook",
+    "release/catalog.json",
+    "preview",
+    "release/proposals/p3-evening-deploy.json"
+  ],
+  "returncode": 0,
+  "stdout": "{\n  \"revision\": \"release-drill-2026-12-02\",\n  \"result\": [\n    {\n      \"setting\": \"evidence_source\",\n      \"owner\": \"baseline-observer\",\n      \"before\": \"baseline-observer\",\n      \"after\": \"baseline-observer\",\n      \"changed\": false\n    },\n    {\n      \"setting\": \"guard_channel\",\n      \"owner\": \"guard-builder\",\n      \"before\": \"baseline-guard\",\n      \"after\": \"guard-v2-candidate\",\n      \"changed\": true\n    },\n    {\n      \"setting\": \"isolation_slot\",\n      \"owner\": \"isolation-custody\",\n      \"before\": \"ISO-A\",\n      \"after\": \"ISO-C\",\n      \"changed\": true\n    },\n    {\n      \"setting\": \"limited_probe_only\",\n      \"owner\": \"probe-audit\",\n      \"before\": false,\n      \"after\": false,\n      \"changed\": false\n    },\n    {\n      \"setting\": \"observer_required\",\n      \"owner\": \"baseline-observer\",\n      \"before\": true,\n      \"after\": true,\n      \"changed\": false\n    },\n    {\n      \"setting\": \"old_window_continuous\",\n      \"owner\": \"old-window-ops\",\n      \"before\": true,\n      \"after\": false,\n      \"changed\": true\n    },\n    {\n      \"setting\": \"publication_enabled\",\n      \"owner\": \"duty-desk\",\n      \"before\": false,\n      \"after\": false,\n      \"changed\": false\n    },\n    {\n      \"setting\": \"publish_allowlist\",\n      \"owner\": \"approval-authority\",\n      \"before\": \"batch_no,approved_total\",\n      \"after\": \"batch_no,approved_total\",\n      \"changed\": false\n    },\n    {\n      \"setting\": \"redact_unapproved\",\n      \"owner\": \"approval-authority\",\n      \"before\": true,\n      \"after\": true,\n      \"changed\": false\n    },\n    {\n      \"setting\": \"summary_columns\",\n      \"owner\": \"approval-authority\",\n      \"before\": 2,\n      \"after\": 2,\n      \"changed\": false\n    }\n  ]\n}\n",
+  "stderr": "",
+  "captured_at": "2026-12-02T20:23:32+00:00"
+}

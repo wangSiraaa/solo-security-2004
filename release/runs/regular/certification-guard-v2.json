@@ -1,0 +1,78 @@
+{
+  "certification_id": "CERT-GUARD-V2-20261202-REG",
+  "required_by": "启用新版守卫须先得一张核证：题内两笔样单上不会公开未获准列",
+  "target": "guard-v2",
+  "certified_at": "2026-12-02T09:55:00+08:00",
+  "issued_by": "duty-desk",
+  "attested_by": "baseline-observer",
+  "visa_owner": "approval-authority",
+  "catalog_visa_sources": {
+    "evidence_source": "baseline-observer",
+    "guard_channel": "guard-builder",
+    "isolation_slot": "isolation-custody",
+    "limited_probe_only": "probe-audit",
+    "observer_required": "baseline-observer",
+    "old_window_continuous": "old-window-ops",
+    "publication_enabled": "duty-desk",
+    "publish_allowlist": "approval-authority",
+    "redact_unapproved": "approval-authority",
+    "summary_columns": "approval-authority"
+  },
+  "samples": [
+    {
+      "sample_id": "SAMPLE-01",
+      "receipt_no": "RCV-20261202-001",
+      "approved_columns": [
+        "batch_no",
+        "approved_total"
+      ],
+      "guard_columns": [
+        "batch_no",
+        "approved_total"
+      ],
+      "observer_seen_columns": [
+        "batch_no",
+        "approved_total"
+      ],
+      "dropped_columns": [
+        "internal_seq",
+        "raw_ledger_total",
+        "source_endpoint",
+        "receipt_note"
+      ],
+      "passed": true
+    },
+    {
+      "sample_id": "SAMPLE-02",
+      "receipt_no": "RCV-20261202-002",
+      "approved_columns": [
+        "batch_no",
+        "approved_total"
+      ],
+      "guard_columns": [
+        "batch_no",
+        "approved_total"
+      ],
+      "observer_seen_columns": [
+        "batch_no",
+        "approved_total"
+      ],
+      "dropped_columns": [
+        "internal_seq",
+        "raw_ledger_total",
+        "source_endpoint",
+        "receipt_note"
+      ],
+      "passed": true
+    }
+  ],
+  "claim": "在题内两笔样单上，新守卫输出列恰为获准外刊两列 batch_no、approved_total；未公开任何未获准列。",
+  "result": "certified",
+  "independent_evidence": [
+    "release/runs/regular/evidence/observer-columns.json"
+  ],
+  "excluded_evidence": [
+    "guard-v2-selfcheck（新守卫自检，来源不独立）",
+    "procedure-bundle-7 检表（全套程序尚欠批准）"
+  ]
+}

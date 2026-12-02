@@ -1,0 +1,15 @@
+{
+  "stage": "iso-evening",
+  "changes": {
+    "guard_channel": "guard-v2-candidate",
+    "publish_allowlist": "batch_no,approved_total",
+    "redact_unapproved": true,
+    "publication_enabled": false,
+    "evidence_source": "baseline-observer",
+    "isolation_slot": "ISO-C",
+    "observer_required": true,
+    "summary_columns": 2,
+    "limited_probe_only": false,
+    "old_window_continuous": false
+  }
+}

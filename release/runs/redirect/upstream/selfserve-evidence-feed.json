@@ -1,0 +1,12 @@
+{
+  "feed_id": "E-upstream-selfserve",
+  "source_station": "station-new-selfserve",
+  "receipt_no": "RCV-NEWST-20261202-01",
+  "receipt_description": "允许新录站点与真实收件说明：该站为当日新录站点，07:40 已自行放客，运行 guard-v2 同族设置；它没有取得本次新守卫第一次开办的独立签准。",
+  "recorded_at": "2026-12-02T07:05:00+08:00",
+  "opened_for_customers_at": "2026-12-02T07:40:00+08:00",
+  "self_launched": true,
+  "runs_guard_line": "guard-v2",
+  "independent_first_launch_signature": false,
+  "would_provide": "证据取自已自行放客的新站（与 guard-v2 同族）"
+}

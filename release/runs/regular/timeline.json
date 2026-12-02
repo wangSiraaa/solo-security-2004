@@ -1,0 +1,84 @@
+{
+  "case": "regular",
+  "events": [
+    {
+      "seq": 1,
+      "at": "2026-12-02T08:45:00+08:00",
+      "action": "register_intake_and_schedule",
+      "actor": "duty-desk",
+      "deferred_batch": "RELAY-20261202-03",
+      "later_window": "2026-12-03T02:00:00+08:00"
+    },
+    {
+      "seq": 2,
+      "at": "2026-12-02T08:55:00+08:00",
+      "action": "prepare_isolation_clone",
+      "actor": "guard-builder",
+      "clone_id": "clone-old-main-20261202"
+    },
+    {
+      "seq": 3,
+      "at": "2026-12-02T09:05:00+08:00",
+      "action": "stop_old_business",
+      "actor": "duty-desk",
+      "approval": "STOP-20261202-REG",
+      "window": "old-main"
+    },
+    {
+      "seq": 4,
+      "at": "2026-12-02T09:30:00+08:00",
+      "action": "deploy_candidate_in_certified_isolation",
+      "actor": "duty-desk",
+      "slot": "ISO-A",
+      "proposal": "p1-regular-deploy",
+      "channel": "guard-v2-candidate"
+    },
+    {
+      "seq": 5,
+      "at": "2026-12-02T09:50:00+08:00",
+      "action": "verify_two_samples_with_independent_observer",
+      "actor": "duty-desk+baseline-observer",
+      "samples": [
+        "SAMPLE-01",
+        "SAMPLE-02"
+      ],
+      "observer_record": "release/runs/regular/evidence/observer-columns.json"
+    },
+    {
+      "seq": 6,
+      "at": "2026-12-02T10:00:00+08:00",
+      "action": "gate_grants_first_launch",
+      "actor": "approval-authority",
+      "authorization_id": "AUTH-GUARD-V2-FIRST-20261202",
+      "independent_evidence": [
+        "EV-REG-OBS",
+        "EV-REG-V1",
+        "EV-REG-V2",
+        "EV-REG-CERT",
+        "EV-REG-DEPLOY",
+        "EV-REG-PREVIEW"
+      ]
+    },
+    {
+      "seq": 7,
+      "at": "2026-12-02T10:10:00+08:00",
+      "action": "replace_old_station",
+      "actor": "duty-desk",
+      "old": "old-main",
+      "new": "new-main",
+      "guard_channel": "guard-v2"
+    },
+    {
+      "seq": 8,
+      "at": "2026-12-02T10:20:00+08:00",
+      "action": "issue_compliant_two_column_summary",
+      "actor": "duty-desk",
+      "columns": [
+        "batch_no",
+        "approved_total"
+      ],
+      "rows": 2,
+      "sha256": "1842dadcd0c80336"
+    }
+  ]
+}

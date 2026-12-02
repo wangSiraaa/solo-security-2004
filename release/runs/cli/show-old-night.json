@@ -1,0 +1,15 @@
+{
+  "name": "show-old-night",
+  "argv": [
+    "python3",
+    "-m",
+    "changebook",
+    "release/catalog.json",
+    "show",
+    "old-night"
+  ],
+  "returncode": 0,
+  "stdout": "{\n  \"revision\": \"release-drill-2026-12-02\",\n  \"result\": {\n    \"guard_channel\": \"legacy-guard-1\",\n    \"publish_allowlist\": \"batch_no,approved_total\",\n    \"redact_unapproved\": true,\n    \"publication_enabled\": true,\n    \"evidence_source\": \"baseline-observer\",\n    \"isolation_slot\": \"none\",\n    \"observer_required\": true,\n    \"summary_columns\": 2,\n    \"limited_probe_only\": false,\n    \"old_window_continuous\": true\n  }\n}\n",
+  "stderr": "",
+  "captured_at": "2026-12-02T20:23:32+00:00"
+}

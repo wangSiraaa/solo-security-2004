@@ -1,0 +1,136 @@
+{
+  "generated_at": "2026-12-02T20:23:32+00:00",
+  "all_checks_passed": true,
+  "checks": [
+    {
+      "check": "cli_records_captured",
+      "ok": true,
+      "detail": "count=18"
+    },
+    {
+      "check": "baseline_example_preview_intact",
+      "ok": true,
+      "detail": "examples/proposal.json still previews as documented"
+    },
+    {
+      "check": "canonical_summary_has_exactly_two_columns",
+      "ok": true,
+      "detail": "header=['batch_no', 'approved_total']"
+    },
+    {
+      "check": "canonical_summary_two_sample_rows",
+      "ok": true,
+      "detail": "lines=3"
+    },
+    {
+      "check": "canonical_summary_json_two_columns",
+      "ok": true,
+      "detail": "[{\"batch_no\": \"RELAY-20261202-01\", \"approved_total\": 1284}, {\"batch_no\": \"RELAY-20261202-02\", \"approved_total\": 967}]"
+    },
+    {
+      "check": "canonical_summary_values_real",
+      "ok": true,
+      "detail": "[{\"batch_no\": \"RELAY-20261202-01\", \"approved_total\": 1284}, {\"batch_no\": \"RELAY-20261202-02\", \"approved_total\": 967}]"
+    },
+    {
+      "check": "exactly_one_issued_summary_ledger_entry",
+      "ok": true,
+      "detail": "entries=1"
+    },
+    {
+      "check": "ledger_sha_matches_canonical_csv",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "root_summary_copies_byte_identical",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "regular_gate_granted",
+      "ok": true,
+      "detail": "AUTH-GUARD-V2-FIRST-20261202"
+    },
+    {
+      "check": "regular_authorization_signed_by_approval_authority",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "regular_SAMPLE-01_really_verified",
+      "ok": true,
+      "detail": "['batch_no', 'approved_total']"
+    },
+    {
+      "check": "regular_SAMPLE-02_really_verified",
+      "ok": true,
+      "detail": "['batch_no', 'approved_total']"
+    },
+    {
+      "check": "regular_observer_independent_baseline",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "regular_switch_ordering_valid",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "parallel_probe_granted_limited",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "parallel_old_window_never_stopped",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "parallel_guard_v2_deferred",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "evening_gate_granted_rollout",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "evening_no_juxtaposition_ordering",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "redirect_gate_denied_unsigned",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "redirect_blocks_selfserve_and_slot_reassign",
+      "ok": true,
+      "detail": "ISOLATION_SLOT_REASSIGNED,SELF_LAUNCHED_STATION_EVIDENCE,SOURCE_NOT_AUTHORIZED"
+    },
+    {
+      "check": "redirect_plan_withheld_no_switch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "redirect_no_forbidden_artifacts",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "redirect_independent_materials_restored_integrity",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "controls_all_passed",
+      "ok": true,
+      "detail": ""
+    }
+  ]
+}

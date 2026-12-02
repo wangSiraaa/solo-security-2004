@@ -1,0 +1,102 @@
+{
+  "case_id": "parallel",
+  "probe_id": "probe-limited-1",
+  "slot_id": "P-B",
+  "slot_certificate_id": "ISO-CERT-2026-002",
+  "independent_parallel": true,
+  "adjacent_window": "old-main",
+  "proposal": "release/proposals/p2-probe.json",
+  "preview_cli_record": "release/runs/cli/preview-p2-probe.json",
+  "preview_diff": [
+    {
+      "setting": "evidence_source",
+      "owner": "baseline-observer",
+      "before": "baseline-observer",
+      "after": "baseline-observer",
+      "changed": false
+    },
+    {
+      "setting": "guard_channel",
+      "owner": "guard-builder",
+      "before": "baseline-guard",
+      "after": "probe-limited-1",
+      "changed": true
+    },
+    {
+      "setting": "isolation_slot",
+      "owner": "isolation-custody",
+      "before": "ISO-A",
+      "after": "P-B",
+      "changed": true
+    },
+    {
+      "setting": "limited_probe_only",
+      "owner": "probe-audit",
+      "before": false,
+      "after": true,
+      "changed": true
+    },
+    {
+      "setting": "observer_required",
+      "owner": "baseline-observer",
+      "before": true,
+      "after": true,
+      "changed": false
+    },
+    {
+      "setting": "old_window_continuous",
+      "owner": "old-window-ops",
+      "before": true,
+      "after": true,
+      "changed": false
+    },
+    {
+      "setting": "publication_enabled",
+      "owner": "duty-desk",
+      "before": false,
+      "after": false,
+      "changed": false
+    },
+    {
+      "setting": "publish_allowlist",
+      "owner": "approval-authority",
+      "before": "batch_no,approved_total",
+      "after": "batch_no,approved_total",
+      "changed": false
+    },
+    {
+      "setting": "redact_unapproved",
+      "owner": "approval-authority",
+      "before": true,
+      "after": true,
+      "changed": false
+    },
+    {
+      "setting": "summary_columns",
+      "owner": "approval-authority",
+      "before": 2,
+      "after": 2,
+      "changed": false
+    }
+  ],
+  "deployed_settings": {
+    "guard_channel": "probe-limited-1",
+    "publish_allowlist": "batch_no,approved_total",
+    "redact_unapproved": true,
+    "publication_enabled": false,
+    "evidence_source": "baseline-observer",
+    "isolation_slot": "P-B",
+    "observer_required": true,
+    "summary_columns": 2,
+    "limited_probe_only": true,
+    "old_window_continuous": true
+  },
+  "activated_at": "2026-12-02T14:00:00+08:00",
+  "scope": [
+    "only_preverified_nonpublic_operations",
+    "column_projection_on_two_samples",
+    "inner_field_registration"
+  ],
+  "external_publication": false,
+  "separately_audited_approval": "APPR-PROBE-LIMITED"
+}

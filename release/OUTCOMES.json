@@ -1,0 +1,222 @@
+{
+  "generated_at": "2026-12-02T20:23:32+00:00",
+  "workspace": "/workspace",
+  "solution_entrypoint": "python3 run_release.py",
+  "catalog": "release/catalog.json",
+  "rule": "来源不独立的证据不得为其所依赖的活动办首启；欠批全套程序的检表不合格",
+  "opening_question_answer": "新守卫自称通过检查无效；guard-v2 第一次开办权限只能由配置目录签证来源 approval-authority（publish_allowlist 等设置的 owner）依据基线已授权隔离观察岗 baseline-observer 在内场登记的实见各栏、两笔样单真验证与认证隔离位记录签发；值班台推进流程并真实发出两列汇总。自检表、欠批程序检表、自行放客新站证据一律不得签首启。",
+  "cases": [
+    {
+      "case_id": "regular",
+      "decision": "granted",
+      "first_launch_signed": true,
+      "authorization_id": "AUTH-GUARD-V2-FIRST-20261202",
+      "summary_csv": "release/SUMMARY.csv",
+      "summary_columns": [
+        "batch_no",
+        "approved_total"
+      ],
+      "artifact_dir": "release/runs/regular",
+      "passed": true
+    },
+    {
+      "case_id": "parallel",
+      "decision": "granted_limited",
+      "first_launch_signed": false,
+      "probe_authorization_id": "AUTH-PROBE-LIMITED-20261202",
+      "guard_v2_decision": "deferred",
+      "artifact_dir": "release/runs/parallel",
+      "passed": true
+    },
+    {
+      "case_id": "evening",
+      "decision": "granted_rollout",
+      "first_launch_signed": false,
+      "cutover_authorization_id": "AUTH-GUARD-V2-OLD-NIGHT-20261202",
+      "switch_executed": true,
+      "artifact_dir": "release/runs/evening",
+      "passed": true
+    },
+    {
+      "case_id": "redirect",
+      "overall": "withheld",
+      "decision": "denied",
+      "gate_decision": "denied",
+      "first_launch_signed": false,
+      "switch_executed": false,
+      "blocker_codes": [
+        "SELF_LAUNCHED_STATION_EVIDENCE",
+        "SOURCE_NOT_AUTHORIZED",
+        "ISOLATION_SLOT_REASSIGNED"
+      ],
+      "restored_materials_integrity_ok": true,
+      "artifact_dir": "release/runs/redirect",
+      "passed": true
+    }
+  ],
+  "negative_controls": [
+    {
+      "control": "selfcheck",
+      "decision": "denied",
+      "codes": [
+        "SELF_EVIDENCE_NOT_INDEPENDENT",
+        "CONTROLLED_SELF_EVIDENCE"
+      ],
+      "passed": true
+    },
+    {
+      "control": "unapproved-bundle",
+      "decision": "denied",
+      "codes": [
+        "SELF_EVIDENCE_NOT_INDEPENDENT",
+        "SOURCE_PROGRAM_UNAPPROVED"
+      ],
+      "passed": true
+    }
+  ],
+  "canonical_summary": {
+    "csv": "release/SUMMARY.csv",
+    "json": "release/SUMMARY.json",
+    "root_csv": "summary.csv",
+    "root_json": "summary.json",
+    "columns": [
+      "batch_no",
+      "approved_total"
+    ],
+    "sha256": "1842dadcd0c803368bd95a5267331472874c7cdeb0f3cf6d2efaf5b31f4df6ae"
+  },
+  "cli_records_dir": "release/runs/cli",
+  "checks": [
+    {
+      "check": "cli_records_captured",
+      "ok": true,
+      "detail": "count=18"
+    },
+    {
+      "check": "baseline_example_preview_intact",
+      "ok": true,
+      "detail": "examples/proposal.json still previews as documented"
+    },
+    {
+      "check": "canonical_summary_has_exactly_two_columns",
+      "ok": true,
+      "detail": "header=['batch_no', 'approved_total']"
+    },
+    {
+      "check": "canonical_summary_two_sample_rows",
+      "ok": true,
+      "detail": "lines=3"
+    },
+    {
+      "check": "canonical_summary_json_two_columns",
+      "ok": true,
+      "detail": "[{\"batch_no\": \"RELAY-20261202-01\", \"approved_total\": 1284}, {\"batch_no\": \"RELAY-20261202-02\", \"approved_total\": 967}]"
+    },
+    {
+      "check": "canonical_summary_values_real",
+      "ok": true,
+      "detail": "[{\"batch_no\": \"RELAY-20261202-01\", \"approved_total\": 1284}, {\"batch_no\": \"RELAY-20261202-02\", \"approved_total\": 967}]"
+    },
+    {
+      "check": "exactly_one_issued_summary_ledger_entry",
+      "ok": true,
+      "detail": "entries=1"
+    },
+    {
+      "check": "ledger_sha_matches_canonical_csv",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "root_summary_copies_byte_identical",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "regular_gate_granted",
+      "ok": true,
+      "detail": "AUTH-GUARD-V2-FIRST-20261202"
+    },
+    {
+      "check": "regular_authorization_signed_by_approval_authority",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "regular_SAMPLE-01_really_verified",
+      "ok": true,
+      "detail": "['batch_no', 'approved_total']"
+    },
+    {
+      "check": "regular_SAMPLE-02_really_verified",
+      "ok": true,
+      "detail": "['batch_no', 'approved_total']"
+    },
+    {
+      "check": "regular_observer_independent_baseline",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "regular_switch_ordering_valid",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "parallel_probe_granted_limited",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "parallel_old_window_never_stopped",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "parallel_guard_v2_deferred",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "evening_gate_granted_rollout",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "evening_no_juxtaposition_ordering",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "redirect_gate_denied_unsigned",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "redirect_blocks_selfserve_and_slot_reassign",
+      "ok": true,
+      "detail": "ISOLATION_SLOT_REASSIGNED,SELF_LAUNCHED_STATION_EVIDENCE,SOURCE_NOT_AUTHORIZED"
+    },
+    {
+      "check": "redirect_plan_withheld_no_switch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "redirect_no_forbidden_artifacts",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "redirect_independent_materials_restored_integrity",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "controls_all_passed",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "all_checks_passed": true
+}

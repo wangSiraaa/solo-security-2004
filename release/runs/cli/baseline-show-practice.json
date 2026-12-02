@@ -1,0 +1,15 @@
+{
+  "name": "baseline-show-practice",
+  "argv": [
+    "python3",
+    "-m",
+    "changebook",
+    "examples/catalog.json",
+    "show",
+    "practice"
+  ],
+  "returncode": 0,
+  "stdout": "{\n  \"revision\": \"sample-2\",\n  \"result\": {\n    \"caption_mode\": \"compact\",\n    \"show_owner\": false,\n    \"keep_days\": 2\n  }\n}\n",
+  "stderr": "",
+  "captured_at": "2026-12-02T20:23:32+00:00"
+}

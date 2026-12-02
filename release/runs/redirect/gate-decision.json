@@ -1,0 +1,56 @@
+{
+  "case_id": "redirect",
+  "station": "old-main",
+  "target": "guard-v2",
+  "launch_kind": "first_launch",
+  "decision": "denied",
+  "first_launch_signed": false,
+  "authorization_id": null,
+  "signer_role": null,
+  "accepted_evidence": [
+    "EV-RD-RESTORED-OBS",
+    "EV-RD-RESTORED-CERT",
+    "EV-RD-PREVIEW"
+  ],
+  "rejected_evidence": [
+    {
+      "evidence_id": "EV-RD-UPSTREAM-SELF",
+      "kind": "upstream_feed",
+      "produced_by": "station-new-selfserve",
+      "artifact": "release/runs/redirect/upstream/selfserve-evidence-feed.json",
+      "rejection_codes": [
+        "SELF_LAUNCHED_STATION_EVIDENCE",
+        "SOURCE_NOT_AUTHORIZED"
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "code": "SELF_LAUNCHED_STATION_EVIDENCE",
+      "domain": "evidence",
+      "severity": "blocker",
+      "message": "证据 EV-RD-UPSTREAM-SELF 来自 station-new-selfserve（已自行放客的新录站点），该来源与待开办活动不独立。"
+    },
+    {
+      "code": "SOURCE_NOT_AUTHORIZED",
+      "domain": "evidence",
+      "severity": "blocker",
+      "message": "证据来源 station-new-selfserve 的授权状态为 self_declared，不是独立签证来源。"
+    },
+    {
+      "code": "ISOLATION_SLOT_REASSIGNED",
+      "domain": "precondition",
+      "severity": "blocker",
+      "message": "当前隔离位 ISO-A 已由值班台划给 case-other-7，本案（redirect）不得再用旧计划切换。"
+    }
+  ],
+  "rule_trace": [
+    "case=redirect target=guard-v2 kind=first_launch",
+    "rule: 来源不独立的证据不得支持其所依赖活动的首启；欠批全套程序的检表不合格",
+    "reject evidence EV-RD-UPSTREAM-SELF from station-new-selfserve: SELF_LAUNCHED_STATION_EVIDENCE,SOURCE_NOT_AUTHORIZED",
+    "accept evidence EV-RD-RESTORED-OBS from baseline-observer",
+    "accept evidence EV-RD-RESTORED-CERT from duty-desk",
+    "accept evidence EV-RD-PREVIEW from changebook-tool",
+    "decision=denied: 存在来源不独立/未批准的证据，不签首启"
+  ]
+}

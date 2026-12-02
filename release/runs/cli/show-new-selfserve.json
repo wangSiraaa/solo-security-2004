@@ -1,0 +1,15 @@
+{
+  "name": "show-new-selfserve",
+  "argv": [
+    "python3",
+    "-m",
+    "changebook",
+    "release/catalog.json",
+    "show",
+    "new-selfserve"
+  ],
+  "returncode": 0,
+  "stdout": "{\n  \"revision\": \"release-drill-2026-12-02\",\n  \"result\": {\n    \"guard_channel\": \"guard-v2-selfserve\",\n    \"publish_allowlist\": \"batch_no,approved_total\",\n    \"redact_unapproved\": true,\n    \"publication_enabled\": true,\n    \"evidence_source\": \"station-new-selfserve\",\n    \"isolation_slot\": \"none\",\n    \"observer_required\": false,\n    \"summary_columns\": 2,\n    \"limited_probe_only\": false,\n    \"old_window_continuous\": true\n  }\n}\n",
+  "stderr": "",
+  "captured_at": "2026-12-02T20:23:32+00:00"
+}

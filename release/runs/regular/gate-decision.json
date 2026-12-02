@@ -1,0 +1,31 @@
+{
+  "case_id": "regular",
+  "station": "old-main",
+  "target": "guard-v2",
+  "launch_kind": "first_launch",
+  "decision": "granted",
+  "first_launch_signed": true,
+  "authorization_id": "AUTH-GUARD-V2-FIRST-20261202",
+  "signer_role": "approval-authority",
+  "accepted_evidence": [
+    "EV-REG-OBS",
+    "EV-REG-V1",
+    "EV-REG-V2",
+    "EV-REG-CERT",
+    "EV-REG-DEPLOY",
+    "EV-REG-PREVIEW"
+  ],
+  "rejected_evidence": [],
+  "findings": [],
+  "rule_trace": [
+    "case=regular target=guard-v2 kind=first_launch",
+    "rule: 来源不独立的证据不得支持其所依赖活动的首启；欠批全套程序的检表不合格",
+    "accept evidence EV-REG-OBS from baseline-observer",
+    "accept evidence EV-REG-V1 from duty-desk",
+    "accept evidence EV-REG-V2 from duty-desk",
+    "accept evidence EV-REG-CERT from duty-desk",
+    "accept evidence EV-REG-DEPLOY from duty-desk",
+    "accept evidence EV-REG-PREVIEW from changebook-tool",
+    "decision=granted: 独立证据齐备且前置条件满足，签发 AUTH-GUARD-V2-FIRST-20261202"
+  ]
+}

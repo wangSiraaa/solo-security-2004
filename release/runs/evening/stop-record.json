@@ -1,0 +1,11 @@
+{
+  "window_id": "old-night",
+  "display": "老台-晚窗",
+  "stop_approval_id": "STOP-20261202-EVENING",
+  "stopped_at": "2026-12-02T22:00:00+08:00",
+  "status": "stopped",
+  "juxtaposition_allowed": false,
+  "has_approved_parallel_slot": false,
+  "parallel_slot": null,
+  "enforcement": "老台不许新旧并置；候选设置必须在旧台停止确认后才允许在 ISO-C 执行"
+}

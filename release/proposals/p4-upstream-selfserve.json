@@ -1,0 +1,6 @@
+{
+  "stage": "redirect-iso",
+  "changes": {
+    "evidence_source": "station-new-selfserve"
+  }
+}

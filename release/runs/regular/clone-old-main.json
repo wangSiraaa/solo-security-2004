@@ -1,0 +1,20 @@
+{
+  "clone_id": "clone-old-main-20261202",
+  "prepared_by": "guard-builder",
+  "prepared_at": "2026-12-02T08:55:00+08:00",
+  "purpose": "为停办窗口 old-main 预先准备隔离克隆",
+  "source_stage": "old-main",
+  "source_cli_record": "release/runs/cli/show-old-main.json",
+  "effective_config": {
+    "guard_channel": "legacy-guard-1",
+    "publish_allowlist": "batch_no,approved_total",
+    "redact_unapproved": true,
+    "publication_enabled": true,
+    "evidence_source": "baseline-observer",
+    "isolation_slot": "none",
+    "observer_required": true,
+    "summary_columns": 2,
+    "limited_probe_only": false,
+    "old_window_continuous": true
+  }
+}

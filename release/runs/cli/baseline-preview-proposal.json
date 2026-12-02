@@ -1,0 +1,15 @@
+{
+  "name": "baseline-preview-proposal",
+  "argv": [
+    "python3",
+    "-m",
+    "changebook",
+    "examples/catalog.json",
+    "preview",
+    "examples/proposal.json"
+  ],
+  "returncode": 0,
+  "stdout": "{\n  \"revision\": \"sample-2\",\n  \"result\": [\n    {\n      \"setting\": \"caption_mode\",\n      \"owner\": \"desk\",\n      \"before\": \"compact\",\n      \"after\": \"plain\",\n      \"changed\": true\n    },\n    {\n      \"setting\": \"keep_days\",\n      \"owner\": \"custody\",\n      \"before\": 2,\n      \"after\": 4,\n      \"changed\": true\n    }\n  ]\n}\n",
+  "stderr": "",
+  "captured_at": "2026-12-02T20:23:32+00:00"
+}

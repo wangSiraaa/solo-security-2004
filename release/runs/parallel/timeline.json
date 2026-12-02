@@ -1,0 +1,35 @@
+{
+  "case": "parallel",
+  "events": [
+    {
+      "seq": 1,
+      "at": "2026-12-02T13:00:00+08:00",
+      "action": "confirm_old_window_continuous",
+      "actor": "old-window-ops",
+      "window": "old-main",
+      "state": "operating"
+    },
+    {
+      "seq": 2,
+      "at": "2026-12-02T14:00:00+08:00",
+      "action": "first_activate_separately_audited_limited_probe",
+      "actor": "probe-audit+duty-desk",
+      "slot": "P-B",
+      "scope": "non-public-only"
+    },
+    {
+      "seq": 3,
+      "at": "2026-12-02T14:20:00+08:00",
+      "action": "probe_runs_two_samples_and_observer_registers",
+      "actor": "baseline-observer",
+      "evidence": "release/runs/parallel/evidence/parallel-observer-columns.json"
+    },
+    {
+      "seq": 4,
+      "at": "2026-12-02T14:25:00+08:00",
+      "action": "probe_activated_and_continuity_attested",
+      "actor": "duty-desk",
+      "authorization_id": "AUTH-PROBE-LIMITED-20261202"
+    }
+  ]
+}

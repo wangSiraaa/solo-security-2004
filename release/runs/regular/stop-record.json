@@ -1,0 +1,15 @@
+{
+  "window_id": "old-main",
+  "display": "旧窗-主台",
+  "stop_approval_id": "STOP-20261202-REG",
+  "stopped_at": "2026-12-02T09:05:00+08:00",
+  "status": "stopped",
+  "orders_waiting": [
+    "RELAY-20261202-01",
+    "RELAY-20261202-02"
+  ],
+  "orders_may_wait_until_verified": true,
+  "deferred_non_pausable": [
+    "RELAY-20261202-03"
+  ]
+}

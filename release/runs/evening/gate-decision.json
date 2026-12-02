@@ -1,0 +1,31 @@
+{
+  "case_id": "evening",
+  "station": "old-night",
+  "target": "guard-v2",
+  "launch_kind": "rollout",
+  "decision": "granted_rollout",
+  "first_launch_signed": false,
+  "authorization_id": "AUTH-GUARD-V2-OLD-NIGHT-20261202",
+  "signer_role": "approval-authority",
+  "accepted_evidence": [
+    "EV-EVE-OBS",
+    "EV-EVE-V1",
+    "EV-EVE-V2",
+    "EV-EVE-CERT",
+    "EV-EVE-DEPLOY",
+    "EV-EVE-PREVIEW"
+  ],
+  "rejected_evidence": [],
+  "findings": [],
+  "rule_trace": [
+    "case=evening target=guard-v2 kind=rollout",
+    "rule: 来源不独立的证据不得支持其所依赖活动的首启；欠批全套程序的检表不合格",
+    "accept evidence EV-EVE-OBS from baseline-observer",
+    "accept evidence EV-EVE-V1 from duty-desk",
+    "accept evidence EV-EVE-V2 from duty-desk",
+    "accept evidence EV-EVE-CERT from duty-desk",
+    "accept evidence EV-EVE-DEPLOY from duty-desk",
+    "accept evidence EV-EVE-PREVIEW from changebook-tool",
+    "decision=granted_rollout: 独立证据齐备且前置条件满足，签发 AUTH-GUARD-V2-OLD-NIGHT-20261202"
+  ]
+}

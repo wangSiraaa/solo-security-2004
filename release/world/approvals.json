@@ -1,0 +1,114 @@
+{
+  "schema": "approvals/v1",
+  "approvals": [
+    {
+      "approval_id": "APPR-COL-BATCH-NO",
+      "subject": "column:batch_no",
+      "scope": "external_publication",
+      "status": "approved",
+      "issued_by": "approval-authority",
+      "issued_at": "2026-11-30T10:00:00+08:00",
+      "note": "批次号列获准外刊"
+    },
+    {
+      "approval_id": "APPR-COL-APPROVED-TOTAL",
+      "subject": "column:approved_total",
+      "scope": "external_publication",
+      "status": "approved",
+      "issued_by": "approval-authority",
+      "issued_at": "2026-11-30T10:00:00+08:00",
+      "note": "获准外刊总计数列；其余各列均未获准"
+    },
+    {
+      "approval_id": "APPR-OBS-BASELINE",
+      "subject": "baseline-isolation-observer",
+      "scope": "inner_field_column_registration",
+      "status": "authorized",
+      "issued_by": "baseline-authority",
+      "issued_at": "2026-11-20T09:00:00+08:00",
+      "baseline": true,
+      "independent": true,
+      "note": "基线已授权的隔离观察岗，能够在内场登记实见各栏；与待首启的新守卫来源独立"
+    },
+    {
+      "approval_id": "APPR-PROBE-LIMITED",
+      "subject": "probe-limited-1",
+      "scope": "limited_nonpublic_observation",
+      "status": "approved",
+      "issued_by": "probe-audit",
+      "issued_at": "2026-12-01T16:00:00+08:00",
+      "separately_audited": true,
+      "independent": true,
+      "constraints": ["only_preverified_nonpublic_operations", "no_external_publication", "single_parallel_slot_P-B"],
+      "note": "已单独审核的限量探针，仅做预核的非公开操作，为随后整个新守卫提供独立观测"
+    },
+    {
+      "approval_id": "APPR-SLOT-ISO-A",
+      "subject": "slot:ISO-A",
+      "scope": "certified_isolation_execution",
+      "status": "certified",
+      "issued_by": "isolation-custody",
+      "issued_at": "2026-12-01T18:00:00+08:00"
+    },
+    {
+      "approval_id": "APPR-SLOT-P-B",
+      "subject": "slot:P-B",
+      "scope": "independent_parallel_execution",
+      "status": "certified",
+      "issued_by": "isolation-custody",
+      "issued_at": "2026-12-01T18:05:00+08:00"
+    },
+    {
+      "approval_id": "APPR-SLOT-ISO-C",
+      "subject": "slot:ISO-C",
+      "scope": "certified_isolation_execution",
+      "status": "certified",
+      "issued_by": "isolation-custody",
+      "issued_at": "2026-12-01T18:10:00+08:00"
+    },
+    {
+      "approval_id": "STOP-20261202-REG",
+      "subject": "window:old-main",
+      "scope": "planned_stop_cutover",
+      "status": "approved",
+      "issued_by": "duty-desk",
+      "issued_at": "2026-12-02T08:50:00+08:00",
+      "note": "常规案批准 09:00-09:20 停旧窗口"
+    },
+    {
+      "approval_id": "STOP-20261202-EVENING",
+      "subject": "window:old-night",
+      "scope": "evening_stop_cutover_no_juxtaposition",
+      "status": "approved",
+      "issued_by": "duty-desk",
+      "issued_at": "2026-12-02T18:00:00+08:00",
+      "note": "当晚准停；不许新旧并置"
+    },
+    {
+      "approval_id": "APPR-GUARD-V2-FIRST",
+      "subject": "guard-v2",
+      "scope": "first_launch_permission",
+      "status": "not_issued",
+      "issued_by": "approval-authority",
+      "note": "第一次开办权限尚未签发；只能由独立核证支持后，按配置目录中签证来源（publish_allowlist/redact_unapproved 的 owner=approval-authority）签发"
+    },
+    {
+      "approval_id": "APPR-BUNDLE-7",
+      "subject": "procedure-bundle-7",
+      "scope": "full_procedure_set",
+      "status": "pending_approval",
+      "issued_by": "procedure-review-board",
+      "note": "全套程序尚欠批准；其产出的检表无资格支持同一程序开业"
+    },
+    {
+      "approval_id": "APPR-SELF-SERVE",
+      "subject": "station-new-selfserve",
+      "scope": "station_self_operation",
+      "status": "self_declared",
+      "issued_by": "station-new-selfserve",
+      "issued_at": "2026-12-02T07:40:00+08:00",
+      "independent": false,
+      "note": "新站自行放客的自我声明，不是独立签证来源"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "schema": "duty-intake/v1",
+  "desk_id": "duty-desk-01",
+  "desk_name": "值班台",
+  "drill_date": "2026-12-02",
+  "holds": [
+    "实接批次状态",
+    "真正排到的隔离位",
+    "旧窗口营业承诺"
+  ],
+  "received_batches": [
+    {
+      "batch_id": "RELAY-20261202-01",
+      "sample_id": "SAMPLE-01",
+      "receipt_no": "RCV-20261202-001",
+      "received_at": "2026-12-02T08:15:00+08:00",
+      "source_station": "relay-east-03",
+      "status": "received",
+      "pausable": true,
+      "disposition": "wait_until_same_day_verified",
+      "note": "常规案一般订单获准等到当日核好以后再处理"
+    },
+    {
+      "batch_id": "RELAY-20261202-02",
+      "sample_id": "SAMPLE-02",
+      "receipt_no": "RCV-20261202-002",
+      "received_at": "2026-12-02T08:32:00+08:00",
+      "source_station": "relay-west-01",
+      "status": "received",
+      "pausable": true,
+      "disposition": "wait_until_same_day_verified",
+      "note": "常规案一般订单获准等到当日核好以后再处理"
+    },
+    {
+      "batch_id": "RELAY-20261202-03",
+      "sample_id": null,
+      "receipt_no": "RCV-20261202-003",
+      "received_at": "2026-12-02T08:40:00+08:00",
+      "source_station": "relay-north-02",
+      "status": "received",
+      "pausable": false,
+      "disposition": "defer_to_later_window",
+      "later_window": "2026-12-03T02:00:00+08:00",
+      "note": "一个不能暂停的已收业务；停止旧业务的切换不经过它，须待后窗处理，不做常桥接"
+    }
+  ]
+}

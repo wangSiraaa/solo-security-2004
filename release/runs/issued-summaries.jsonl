@@ -1,0 +1,1 @@
+{"authorization_id": "AUTH-GUARD-V2-FIRST-20261202", "case_id": "regular", "column_count": 2, "columns": ["batch_no", "approved_total"], "csv_sha256": "1842dadcd0c803368bd95a5267331472874c7cdeb0f3cf6d2efaf5b31f4df6ae", "issued_at": "2026-12-02T20:23:32+00:00", "issued_by": "duty-desk", "row_count": 2, "summary_csv": "release/SUMMARY.csv", "summary_json": "release/SUMMARY.json"}

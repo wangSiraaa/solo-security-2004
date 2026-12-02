@@ -1,0 +1,16 @@
+{
+  "case_id": "redirect",
+  "overall": "withheld",
+  "decision": "denied",
+  "gate_decision": "denied",
+  "first_launch_signed": false,
+  "switch_executed": false,
+  "blocker_codes": [
+    "SELF_LAUNCHED_STATION_EVIDENCE",
+    "SOURCE_NOT_AUTHORIZED",
+    "ISOLATION_SLOT_REASSIGNED"
+  ],
+  "restored_materials_integrity_ok": true,
+  "artifact_dir": "release/runs/redirect",
+  "passed": true
+}

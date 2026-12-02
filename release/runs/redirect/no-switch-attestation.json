@@ -1,0 +1,10 @@
+{
+  "checked_at": "2026-12-02T20:23:32+00:00",
+  "forbidden_artifacts_absent": {
+    "switch-record.json": true,
+    "first-launch-authorization.json": true,
+    "summary.csv": true,
+    "summary.json": true
+  },
+  "all_absent": true
+}

@@ -1,0 +1,6 @@
+{
+  "stage": "old-night",
+  "changes": {
+    "guard_channel": "guard-v2"
+  }
+}

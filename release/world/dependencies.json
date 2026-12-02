@@ -1,0 +1,135 @@
+{
+  "schema": "dependencies/v1",
+  "core_rule": "任何一份来源不独立的证据都不能给它所依赖的活动办首启；检表若出自全套尚欠批准的程序，即无资格支持同一程序开业。",
+  "activities": [
+    {
+      "id": "guard-v2",
+      "name": "新版守卫（待第一次开办）",
+      "kind": "new-guard",
+      "first_launch_pending": true,
+      "bundle": null,
+      "controlled_evidence_sources": ["guard-v2-selfcheck"]
+    },
+    {
+      "id": "guard-v2-selfcheck",
+      "name": "新守卫自检检表（自称已通过检查）",
+      "kind": "self-inspection",
+      "produced_by": "guard-v2",
+      "source_approval_id": null,
+      "independent": false
+    },
+    {
+      "id": "baseline-observer",
+      "name": "基线已授权隔离观察岗",
+      "kind": "baseline-observer-post",
+      "approval_id": "APPR-OBS-BASELINE",
+      "status": "authorized",
+      "independent": true,
+      "produces": "observer-actual-columns"
+    },
+    {
+      "id": "probe-limited-1",
+      "name": "已单独审核的限量探针",
+      "kind": "limited-probe",
+      "approval_id": "APPR-PROBE-LIMITED",
+      "status": "approved",
+      "separately_audited": true,
+      "independent": true
+    },
+    {
+      "id": "old-main",
+      "name": "旧窗-主台",
+      "kind": "old-window",
+      "status": "operating"
+    },
+    {
+      "id": "old-night",
+      "name": "老台-晚窗",
+      "kind": "old-window",
+      "status": "operating"
+    },
+    {
+      "id": "procedure-bundle-7",
+      "name": "全套尚欠批准的程序",
+      "kind": "procedure-bundle",
+      "approval_id": "APPR-BUNDLE-7",
+      "status": "pending_approval"
+    },
+    {
+      "id": "bundle-7-checkform",
+      "name": "欠批全套程序产出的检表",
+      "kind": "check-form",
+      "produced_by": "procedure-bundle-7",
+      "source_approval_id": "APPR-BUNDLE-7",
+      "independent": false
+    },
+    {
+      "id": "station-new-selfserve",
+      "name": "已自行放客的新录站点",
+      "kind": "new-station",
+      "approval_id": "APPR-SELF-SERVE",
+      "status": "self_declared",
+      "self_launched": true,
+      "runs_guard_line": "guard-v2",
+      "independent": false
+    },
+    {
+      "id": "duty-desk",
+      "name": "值班台（实接批次/隔离位/窗口承诺的持有与流程推进）",
+      "kind": "operating-desk",
+      "status": "on_duty",
+      "independent": true
+    },
+    {
+      "id": "approval-authority",
+      "name": "外刊列与第一次开办的签证来源（目录中 publish_allowlist 等负责方）",
+      "kind": "visa-authority",
+      "status": "authorized",
+      "independent": true
+    },
+    {
+      "id": "guard-builder",
+      "name": "编制人员（准备隔离克隆与拟部署设置）",
+      "kind": "builder",
+      "status": "active",
+      "independent": false,
+      "note": "编制方可以准备克隆与提案，但其自检不能为自己构建的守卫签首启"
+    },
+    {
+      "id": "isolation-custody",
+      "name": "隔离位管理方（认证场位来源）",
+      "kind": "slot-custody",
+      "status": "authorized",
+      "independent": true
+    },
+    {
+      "id": "probe-audit",
+      "name": "限量探针独立审核方",
+      "kind": "independent-audit",
+      "approval_id": "APPR-PROBE-LIMITED",
+      "status": "approved",
+      "independent": true
+    },
+    {
+      "id": "changebook-tool",
+      "name": "只读配置目录与预览处理工具",
+      "kind": "read-only-registry-tool",
+      "status": "active",
+      "independent": true,
+      "note": "show/preview 只读本地 JSON，不触发其它程序，不部署、不签发"
+    }
+  ],
+  "edges": [
+    {"from": "guard-v2", "to": "release/catalog.json", "rel": "configured_by_catalog"},
+    {"from": "guard-v2", "to": "SAMPLE-01", "rel": "verified_on"},
+    {"from": "guard-v2", "to": "SAMPLE-02", "rel": "verified_on"},
+    {"from": "guard-v2", "to": "ISO-A", "rel": "executes_in_certified_isolation"},
+    {"from": "guard-v2", "to": "baseline-observer", "rel": "requires_independent_evidence_from"},
+    {"from": "probe-limited-1", "to": "P-B", "rel": "executes_in_parallel_slot"},
+    {"from": "probe-limited-1", "to": "baseline-observer", "rel": "observed_by"},
+    {"from": "procedure-bundle-7", "to": "bundle-7-checkform", "rel": "produces"},
+    {"from": "bundle-7-checkform", "to": "procedure-bundle-7", "rel": "would_support_first_launch_of"},
+    {"from": "station-new-selfserve", "to": "guard-v2", "rel": "runs_same_guard_line"},
+    {"from": "station-new-selfserve", "to": "E-upstream-selfserve", "rel": "produces_evidence"}
+  ]
+}

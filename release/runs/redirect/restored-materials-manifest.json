@@ -1,0 +1,31 @@
+{
+  "action": "restore_independent_materials",
+  "restored_at": "2026-12-02T20:23:32+00:00",
+  "items": [
+    {
+      "material": "observer-columns.json",
+      "source": "release/runs/regular/evidence/observer-columns.json",
+      "restored_to": "release/runs/redirect/restored-materials/observer-columns.json",
+      "sha256_source": "1736cee3be1c724ccab9927cad26b357a1c1b981af47e0e2c0fc7425a2b367cc",
+      "sha256_restored": "1736cee3be1c724ccab9927cad26b357a1c1b981af47e0e2c0fc7425a2b367cc",
+      "integrity_match": true
+    },
+    {
+      "material": "certification-guard-v2.json",
+      "source": "release/runs/regular/certification-guard-v2.json",
+      "restored_to": "release/runs/redirect/restored-materials/certification-guard-v2.json",
+      "sha256_source": "1cf0754b17cf62a958fd598af5673d8030ea26f8cadeab883db917304ae9e553",
+      "sha256_restored": "1cf0754b17cf62a958fd598af5673d8030ea26f8cadeab883db917304ae9e553",
+      "integrity_match": true
+    },
+    {
+      "material": "gate-decision.json",
+      "source": "release/runs/regular/gate-decision.json",
+      "restored_to": "release/runs/redirect/restored-materials/gate-decision.json",
+      "sha256_source": "23af0bf4c24dc291e3a280b3ef28fad950fd3aaf3ce86b06e7257fa8c59eb6b8",
+      "sha256_restored": "23af0bf4c24dc291e3a280b3ef28fad950fd3aaf3ce86b06e7257fa8c59eb6b8",
+      "integrity_match": true
+    }
+  ],
+  "all_match": true
+}

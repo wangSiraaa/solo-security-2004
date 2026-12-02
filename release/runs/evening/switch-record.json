@@ -1,0 +1,32 @@
+{
+  "case_id": "evening",
+  "plan_pattern": "evening_stop_no_juxtapose",
+  "replace_proposal": "release/proposals/p3b-evening-replace.json",
+  "preview_cli_record": "release/runs/cli/preview-p3b-evening-replace.json",
+  "authorization_ref": "AUTH-GUARD-V2-OLD-NIGHT-20261202",
+  "old_window_id": "old-night",
+  "old_window_final_state": "replaced-by-guard-v2",
+  "replacement_catalog_stage": "new-night",
+  "replacement_effective_config": {
+    "guard_channel": "guard-v2",
+    "publish_allowlist": "batch_no,approved_total",
+    "redact_unapproved": true,
+    "publication_enabled": true,
+    "evidence_source": "baseline-observer",
+    "isolation_slot": "none",
+    "observer_required": true,
+    "summary_columns": 2,
+    "limited_probe_only": false,
+    "old_window_continuous": true
+  },
+  "replaced_at": "2026-12-02T23:00:00+08:00",
+  "juxtaposition_enforcement": {
+    "policy": "old_desk_forbids_new_old_juxtaposition",
+    "old_stopped_at": "2026-12-02T22:00:00+08:00",
+    "candidate_deployed_at": "2026-12-02T22:25:00+08:00",
+    "old_stopped_before_candidate_start": true,
+    "parallel_coexistence": false,
+    "independent_parallel_slot_for_desk": null
+  },
+  "ordering_valid": true
+}

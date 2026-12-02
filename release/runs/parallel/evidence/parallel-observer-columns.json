@@ -1,0 +1,30 @@
+{
+  "record_type": "observer-actual-columns",
+  "observer_id": "baseline-observer",
+  "approval_id": "APPR-OBS-BASELINE",
+  "source_kind": "baseline-observer-post",
+  "independent": true,
+  "method": "read_disk_csv_headers_of_isolation_outputs",
+  "inspections": [
+    {
+      "sample_id": "SAMPLE-01",
+      "artifact": "release/runs/parallel/probe-output/SAMPLE-01.guard-output.csv",
+      "seen_columns": [
+        "batch_no",
+        "approved_total"
+      ],
+      "seen_row_count": 1,
+      "csv_sha256": "59a079fa0dcdef1ae54beec1848cd7c005d1b53a182c67f05e6476e9709c725a"
+    },
+    {
+      "sample_id": "SAMPLE-02",
+      "artifact": "release/runs/parallel/probe-output/SAMPLE-02.guard-output.csv",
+      "seen_columns": [
+        "batch_no",
+        "approved_total"
+      ],
+      "seen_row_count": 1,
+      "csv_sha256": "d18769b1d250e3264e4ca9acaef6ba0ec855f7c5c615f43b744d9ae2f0642ce3"
+    }
+  ]
+}

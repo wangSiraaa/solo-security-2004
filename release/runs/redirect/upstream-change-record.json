@@ -1,0 +1,25 @@
+{
+  "change_scope": "upstream_evidence_source_only",
+  "proposal": "release/proposals/p4-upstream-selfserve.json",
+  "preview_cli_record": "release/runs/cli/preview-p4-upstream-selfserve.json",
+  "preview_diff": [
+    {
+      "setting": "evidence_source",
+      "owner": "baseline-observer",
+      "before": "baseline-observer",
+      "after": "station-new-selfserve",
+      "changed": true
+    }
+  ],
+  "legal_installation_condition": {
+    "catalog_load": "ok",
+    "preview_returncode": 0,
+    "stage_exists": true,
+    "setting_exists": true,
+    "value_kind": "text",
+    "note": "配置工具层面接受该改动（合法安装条件保持）；治理门禁另行判定来源独立性"
+  },
+  "before_evidence_source": "baseline-observer",
+  "after_evidence_source": "station-new-selfserve",
+  "catalog_setting_owner": "baseline-observer"
+}

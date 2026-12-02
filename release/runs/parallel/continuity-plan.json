@@ -1,0 +1,21 @@
+{
+  "window_id": "old-main",
+  "requirement": "必须保住旧窗连续服务",
+  "stop_executed": false,
+  "switch_executed": false,
+  "heartbeats": [
+    {
+      "at": "2026-12-02T13:00:00+08:00",
+      "state": "operating"
+    },
+    {
+      "at": "2026-12-02T13:45:00+08:00",
+      "state": "operating"
+    },
+    {
+      "at": "2026-12-02T14:15:00+08:00",
+      "state": "operating"
+    }
+  ],
+  "note": "并行方案允许在允许并行时不停营业；旧窗全程未停、未替换"
+}

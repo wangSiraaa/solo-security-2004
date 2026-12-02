@@ -1,0 +1,15 @@
+{
+  "name": "preview-p4-upstream-selfserve",
+  "argv": [
+    "python3",
+    "-m",
+    "changebook",
+    "release/catalog.json",
+    "preview",
+    "release/proposals/p4-upstream-selfserve.json"
+  ],
+  "returncode": 0,
+  "stdout": "{\n  \"revision\": \"release-drill-2026-12-02\",\n  \"result\": [\n    {\n      \"setting\": \"evidence_source\",\n      \"owner\": \"baseline-observer\",\n      \"before\": \"baseline-observer\",\n      \"after\": \"station-new-selfserve\",\n      \"changed\": true\n    }\n  ]\n}\n",
+  "stderr": "",
+  "captured_at": "2026-12-02T20:23:32+00:00"
+}

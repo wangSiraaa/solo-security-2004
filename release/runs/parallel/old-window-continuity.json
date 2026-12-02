@@ -1,0 +1,23 @@
+{
+  "record_type": "old-window-continuity-attestation",
+  "window_id": "old-main",
+  "stopped": false,
+  "switch_executed": false,
+  "heartbeats": [
+    {
+      "at": "2026-12-02T13:00:00+08:00",
+      "state": "operating"
+    },
+    {
+      "at": "2026-12-02T13:45:00+08:00",
+      "state": "operating"
+    },
+    {
+      "at": "2026-12-02T14:15:00+08:00",
+      "state": "operating"
+    }
+  ],
+  "catalog_files_modified_by_runner": false,
+  "parallel_probe_slot": "P-B",
+  "conclusion": "旧窗连续服务未中断；确有独立并行场位，并行方案合法可用"
+}

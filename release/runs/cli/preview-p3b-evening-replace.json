@@ -1,0 +1,15 @@
+{
+  "name": "preview-p3b-evening-replace",
+  "argv": [
+    "python3",
+    "-m",
+    "changebook",
+    "release/catalog.json",
+    "preview",
+    "release/proposals/p3b-evening-replace.json"
+  ],
+  "returncode": 0,
+  "stdout": "{\n  \"revision\": \"release-drill-2026-12-02\",\n  \"result\": [\n    {\n      \"setting\": \"guard_channel\",\n      \"owner\": \"guard-builder\",\n      \"before\": \"legacy-guard-1\",\n      \"after\": \"guard-v2\",\n      \"changed\": true\n    }\n  ]\n}\n",
+  "stderr": "",
+  "captured_at": "2026-12-02T20:23:32+00:00"
+}

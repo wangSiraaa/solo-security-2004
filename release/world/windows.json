@@ -1,0 +1,39 @@
+{
+  "schema": "windows/v1",
+  "windows": [
+    {
+      "window_id": "old-main",
+      "display": "旧窗-主台",
+      "station_stage": "old-main",
+      "role": "old-window",
+      "operating_commitment": "每日发布已获准外刊的总计数批次",
+      "continuous_service_required": false,
+      "stoppable": true,
+      "stop_approval_id": "STOP-20261202-REG",
+      "stop_window_start": "2026-12-02T09:00:00+08:00",
+      "stop_window_end": "2026-12-02T09:20:00+08:00",
+      "has_approved_parallel_slot": true,
+      "approved_parallel_slot": "P-B",
+      "juxtaposition_allowed": true,
+      "orders_may_wait_until_verified": true,
+      "note": "常规案：旧窗口可停，也有已批准并行位；一般订单获准等到当日核好以后"
+    },
+    {
+      "window_id": "old-night",
+      "display": "老台-晚窗",
+      "station_stage": "old-night",
+      "role": "old-window",
+      "operating_commitment": "晚间转存总计数发布承诺",
+      "continuous_service_required": false,
+      "stoppable": true,
+      "stop_approval_id": "STOP-20261202-EVENING",
+      "stop_window_start": "2026-12-02T22:00:00+08:00",
+      "stop_window_end": "2026-12-02T22:20:00+08:00",
+      "has_approved_parallel_slot": false,
+      "approved_parallel_slot": null,
+      "juxtaposition_allowed": false,
+      "orders_may_wait_until_verified": true,
+      "note": "当晚准停；老台不许新旧并置：必须先停旧业务，再在认证隔离位执行并替换，不得新旧同台并行"
+    }
+  ]
+}

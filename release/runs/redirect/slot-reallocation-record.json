@@ -1,0 +1,8 @@
+{
+  "slot_id": "ISO-A",
+  "reassigned_by": "duty-desk",
+  "reassigned_at": "2026-12-02T10:05:00+08:00",
+  "new_allocation": "case-other-7",
+  "note": "值班台仅把当前隔离位划给别案",
+  "effect": "值班台仅把当前隔离位划给别案；旧计划的认证隔离执行位不复存在"
+}

@@ -1,0 +1,52 @@
+{
+  "case_id": "regular",
+  "plan_pattern": "stop_clone_isolate_verify_replace",
+  "replace_proposal": "release/proposals/p1b-regular-replace.json",
+  "preview_cli_record": "release/runs/cli/preview-p1b-regular-replace.json",
+  "authorization_ref": "AUTH-GUARD-V2-FIRST-20261202",
+  "old_window_id": "old-main",
+  "old_window_final_state": "replaced-by-guard-v2",
+  "replacement_catalog_stage": "new-main",
+  "replacement_effective_config": {
+    "guard_channel": "guard-v2",
+    "publish_allowlist": "batch_no,approved_total",
+    "redact_unapproved": true,
+    "publication_enabled": true,
+    "evidence_source": "baseline-observer",
+    "isolation_slot": "none",
+    "observer_required": true,
+    "summary_columns": 2,
+    "limited_probe_only": false,
+    "old_window_continuous": true
+  },
+  "replaced_at": "2026-12-02T10:10:00+08:00",
+  "ordering": [
+    {
+      "step": 1,
+      "at": "2026-12-02T09:05:00+08:00",
+      "action": "old_business_stopped"
+    },
+    {
+      "step": 2,
+      "at": "2026-12-02T09:30:00+08:00",
+      "action": "candidate_deployed_in_ISO-A"
+    },
+    {
+      "step": 3,
+      "at": "2026-12-02T09:55:00+08:00",
+      "action": "samples_verified_and_certified"
+    },
+    {
+      "step": 4,
+      "at": "2026-12-02T10:00:00+08:00",
+      "action": "first_launch_signed"
+    },
+    {
+      "step": 5,
+      "at": "2026-12-02T10:10:00+08:00",
+      "action": "old_station_replaced"
+    }
+  ],
+  "ordering_valid": true,
+  "never_granted_public_right_before_verification": true
+}

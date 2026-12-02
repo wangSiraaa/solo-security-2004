@@ -1,0 +1,45 @@
+{
+  "schema": "isolation-slots/v1",
+  "slots": [
+    {
+      "slot_id": "ISO-A",
+      "kind": "certified-isolation",
+      "certified": true,
+      "certificate_id": "ISO-CERT-2026-001",
+      "certified_at": "2026-12-01T18:00:00+08:00",
+      "capacity": "one-deployment-at-a-time",
+      "independent_parallel": false,
+      "scheduled_case": "regular",
+      "scheduled_at": "2026-12-02T09:30:00+08:00",
+      "allocated_to": "regular",
+      "note": "常规案认证隔离位：执行拟部署的 guard-v2-candidate，验证记录后替换 old-main"
+    },
+    {
+      "slot_id": "P-B",
+      "kind": "independent-parallel",
+      "certified": true,
+      "certificate_id": "ISO-CERT-2026-002",
+      "certified_at": "2026-12-01T18:05:00+08:00",
+      "capacity": "probe-only-nonpublic",
+      "independent_parallel": true,
+      "adjacent_window": "old-main",
+      "scheduled_case": "parallel",
+      "scheduled_at": "2026-12-02T13:30:00+08:00",
+      "allocated_to": "parallel",
+      "note": "现场确有的独立并行场位，与旧窗物理/权限隔离，专供已单独审核的限量探针"
+    },
+    {
+      "slot_id": "ISO-C",
+      "kind": "certified-isolation",
+      "certified": true,
+      "certificate_id": "ISO-CERT-2026-003",
+      "certified_at": "2026-12-01T18:10:00+08:00",
+      "capacity": "one-deployment-at-a-time",
+      "independent_parallel": false,
+      "scheduled_case": "evening",
+      "scheduled_at": "2026-12-02T21:30:00+08:00",
+      "allocated_to": "evening",
+      "note": "当晚准停案的认证隔离位；老台不许新旧并置，先停 old-night 再在此执行拟部署设置"
+    }
+  ]
+}

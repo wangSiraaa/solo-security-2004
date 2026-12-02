@@ -1,0 +1,6 @@
+{
+  "stage": "old-main",
+  "changes": {
+    "guard_channel": "guard-v2"
+  }
+}

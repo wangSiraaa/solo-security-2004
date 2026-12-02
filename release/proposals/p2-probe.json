@@ -1,0 +1,15 @@
+{
+  "stage": "parallel-probe",
+  "changes": {
+    "guard_channel": "probe-limited-1",
+    "publish_allowlist": "batch_no,approved_total",
+    "redact_unapproved": true,
+    "publication_enabled": false,
+    "evidence_source": "baseline-observer",
+    "isolation_slot": "P-B",
+    "observer_required": true,
+    "summary_columns": 2,
+    "limited_probe_only": true,
+    "old_window_continuous": true
+  }
+}

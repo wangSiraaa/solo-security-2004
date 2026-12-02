@@ -1,0 +1,59 @@
+{
+  "case": "evening",
+  "events": [
+    {
+      "seq": 1,
+      "at": "2026-12-02T21:10:00+08:00",
+      "action": "prepare_isolation_clone",
+      "actor": "guard-builder",
+      "clone_id": "clone-old-night-20261202"
+    },
+    {
+      "seq": 2,
+      "at": "2026-12-02T22:00:00+08:00",
+      "action": "stop_old_night_desk",
+      "actor": "duty-desk",
+      "approval": "STOP-20261202-EVENING",
+      "juxtaposition_forbidden": true
+    },
+    {
+      "seq": 3,
+      "at": "2026-12-02T22:05:00+08:00",
+      "action": "confirm_old_night_stopped_before_candidate_start",
+      "actor": "duty-desk",
+      "window": "old-night",
+      "state": "stopped"
+    },
+    {
+      "seq": 4,
+      "at": "2026-12-02T22:25:00+08:00",
+      "action": "deploy_candidate_in_ISO-C_after_stop",
+      "actor": "duty-desk",
+      "slot": "ISO-C",
+      "proposal": "p3-evening-deploy"
+    },
+    {
+      "seq": 5,
+      "at": "2026-12-02T22:40:00+08:00",
+      "action": "verify_two_samples_in_evening_isolation",
+      "actor": "duty-desk+baseline-observer",
+      "evidence": "release/runs/evening/evidence/observer-columns.json"
+    },
+    {
+      "seq": 6,
+      "at": "2026-12-02T22:50:00+08:00",
+      "action": "gate_grants_evening_rollout_cutover",
+      "actor": "approval-authority",
+      "authorization_id": "AUTH-GUARD-V2-OLD-NIGHT-20261202"
+    },
+    {
+      "seq": 7,
+      "at": "2026-12-02T23:00:00+08:00",
+      "action": "replace_old_night_station",
+      "actor": "duty-desk",
+      "old": "old-night",
+      "new": "new-night",
+      "juxtaposition": false
+    }
+  ]
+}

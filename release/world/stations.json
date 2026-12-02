@@ -1,0 +1,66 @@
+{
+  "schema": "stations/v1",
+  "stations": [
+    {
+      "station_id": "old-main",
+      "display": "旧窗-主台",
+      "role": "old-window",
+      "state": "operating",
+      "catalog_stage": "old-main",
+      "receipt_description": "既有旧窗口，承担每日已批准总计数发布承诺"
+    },
+    {
+      "station_id": "old-night",
+      "display": "老台-晚窗",
+      "role": "old-window",
+      "state": "operating",
+      "catalog_stage": "old-night",
+      "receipt_description": "既有晚间老台，当晚获准停办切换，禁止新旧并置"
+    },
+    {
+      "station_id": "ISO-A",
+      "display": "认证隔离位 ISO-A",
+      "role": "certified-isolation",
+      "state": "certified",
+      "catalog_stage": "iso-regular",
+      "receipt_description": "经 ISO-CERT-2026-001 认证的隔离执行位，内场可登记实见各栏"
+    },
+    {
+      "station_id": "P-B",
+      "display": "独立并行位 P-B",
+      "role": "independent-parallel",
+      "state": "certified",
+      "catalog_stage": "parallel-probe",
+      "receipt_description": "与旧窗独立的并行场位，仅排限量探针的预核非公开操作"
+    },
+    {
+      "station_id": "ISO-C",
+      "display": "认证隔离位 ISO-C",
+      "role": "certified-isolation",
+      "state": "certified",
+      "catalog_stage": "iso-evening",
+      "receipt_description": "晚窗案认证隔离位，停旧后执行拟部署设置"
+    },
+    {
+      "station_id": "station-new-selfserve",
+      "display": "新录站点-自行放客站",
+      "role": "newly-recorded-station",
+      "state": "self_launched",
+      "catalog_stage": "new-selfserve",
+      "recorded_at": "2026-12-02T07:05:00+08:00",
+      "receipt_no": "RCV-NEWST-20261202-01",
+      "receipt_description": "允许新录站点与真实收件说明：该站为当日新录站点，07:40 已自行放客，运行 guard-v2 同族设置；它没有取得本次新守卫第一次开办的独立签准。",
+      "opened_for_customers_at": "2026-12-02T07:40:00+08:00",
+      "self_launched": true,
+      "runs_guard_line": "guard-v2",
+      "independent_first_launch_signature": false
+    },
+    {
+      "station_id": "case-other-7",
+      "display": "别案-占用方",
+      "role": "other-case",
+      "state": "scheduled",
+      "receipt_description": "值班台把当前隔离位 ISO-A 划给的别案"
+    }
+  ]
+}
